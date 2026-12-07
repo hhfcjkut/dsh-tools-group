@@ -1,0 +1,16 @@
+# Tools Group bundle layer.
+#
+# Mounts one plugin: on-demand tool families plus the panel that edits them.
+# It only touches tool visibility, so nothing else in the profile has to change.
+#
+# Note: if the older dsh-tool-gate plugin is still installed, disable it —
+# two layers masking tools at once is confusing to debug.
+
+- id: tool-gate
+  name: dsh-tool-gate
+  disabled: true
+
+- insert:
+    - id: tools-group
+      name: 'tools-group'
+      inject: [systemPrompt, tools]

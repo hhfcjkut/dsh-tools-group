@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Tools Group",
+    "description": "On-demand tool families: heavy tools are hidden behind one small label tool per family and appear only when needed, keeping the tool table (and every prompt) small. Includes a panel to group tools, edit prefixes and mark tools resident.",
+    "detail": "docs/DETAIL.md"
+  }
+}
